@@ -1,0 +1,16 @@
+# Executables
+*.exe
+*.out
+
+# PDF files
+*.pdf
+
+# VS Code settings
+.vscode/
+
+# Compiled object files
+*.o
+*.obj
+
+# Debug files
+*.pdb
